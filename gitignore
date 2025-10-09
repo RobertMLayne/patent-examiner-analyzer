@@ -1,0 +1,57 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.coverage*
+.cache/
+.dmypy.json
+dist/
+build/
+*.pkl
+*.ipynb_checkpoints
+
+# === Node / JS ===
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+.pnp.*
+dist/
+coverage/
+.eslintcache
+
+# === IDE / Editor ===
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.code-workspace
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Environments & Secrets ===
+.env
+.env.*
+*.pem
+*.crt
+*.key
+*.p12
+*.keystore
+
+# === Data / Models (use LFS if needed) ===
+data/raw/
+data/processed/
+models/
+checkpoints/
+
+# === Logs / Temp ===
+*.log
+logs/
+tmp/
+temp/
