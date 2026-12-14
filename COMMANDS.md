@@ -1,48 +1,39 @@
-# COMMANDS: initialize locally and push to GitHub
+# Check the existing ExaminerGraph repository
 
-> Target repository: https://github.com/robertmlayne/layneip-examiner-graph
+The GitHub repository is [RobertMLayne/patent-examiner-analyzer](https://github.com/RobertMLayne/patent-examiner-analyzer).
+Its default branch is `main`. The earlier project name in the proposal is
+historical. Keep the existing repository and its history.
 
-## Option A: Git only (HTTPS)
+## Verify a checkout
+
+From a checkout, inspect the branch, pending changes, remote URLs and recent
+history. These commands leave files and branches unchanged. Keep any private
+remote details out of shared logs.
+
 ```powershell
-# From the extracted folder:
-cd .\examinergraph-scaffold
-
-git init
-git add .
-git commit -m "chore(init): scaffold ExaminerGraph repository"
-git branch -M main
-git remote add origin https://github.com/robertmlayne/layneip-examiner-graph.git
-git push -u origin main
+git status --short --branch
+git remote get-url origin
+git remote get-url --push origin
+git log -1 --oneline
+git ls-files -- README.md COMMANDS.md docs
 ```
 
-## Option B: Git only (SSH)
+Both URLs should identify `RobertMLayne/patent-examiner-analyzer`. Confirm
+ownership before changing any remote. If there are local edits, identify who
+owns them before starting a separate change.
+
+## Review a documentation change
+
+Check the [project overview](README.md), [original request](docs/00-project-request.md)
+and [scope](docs/01-scope-and-standards.md) together. Keep implementation
+claims separate from design goals. On your review branch, inspect both the
+working and staged changes before opening a pull request.
+
 ```powershell
-cd .\examinergraph-scaffold
-git init
-git add .
-git commit -m "chore(init): scaffold ExaminerGraph repository"
-git branch -M main
-git remote add origin git@github.com:robertmlayne/layneip-examiner-graph.git
-git push -u origin main
+git diff --check
+git diff --cached --check
+git diff --cached --stat
 ```
 
-## Option C: GitHub CLI (creates remote if needed and pushes)
-```powershell
-# Requires GitHub CLI: https://cli.github.com/
-cd .\examinergraph-scaffold
-git init
-git add .
-git commit -m "chore(init): scaffold ExaminerGraph repository"
-git branch -M main
-gh repo create robertmlayne/layneip-examiner-graph --private --source . --remote origin --push -y
-```
-
-## After push
-```powershell
-# Optional: enable Git LFS if you will track large model/data files
-git lfs install
-git lfs track "*.bin" "*.pt" "*.onnx"
-git add .gitattributes
-git commit -m "chore(lfs): track large artifacts"
-git push
-```
+These checks cover whitespace and changed paths. Open the relative links
+and read the staged text before submitting it for review.
