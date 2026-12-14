@@ -1,8 +1,15 @@
 # ExaminerGraph
 
-Examiner-centric patent AI scaffold. This package provides repo-basics, a composite `.gitignore`, and push commands.
+This repository, [RobertMLayne/patent-examiner-analyzer](https://github.com/RobertMLayne/patent-examiner-analyzer),
+records the design for examiner-focused patent analysis. **ExaminerGraph** is
+the working name used in the original proposal.
 
-- Repo name: `layneip-examiner-graph`
-- License: Apache-2.0 placeholder (add your final LICENSE as needed)
-- Docs: see `docs/` for the original request and a refined scope
-- Commands: see `COMMANDS.md`
+- Read the [original request](docs/00-project-request.md) for the research questions.
+- See the [design and proposed standards](docs/01-scope-and-standards.md) for
+  the planned package, command and testing goals.
+- Use the [checkout guide](COMMANDS.md) to verify the existing repository
+  before making changes.
+
+The current tree contains planning documents and repository configuration.
+It has no runnable analyzer, installable package or test suite. The original
+Apache-2.0 reference was a placeholder. No license file is included.

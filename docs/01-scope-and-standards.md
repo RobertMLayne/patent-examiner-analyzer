@@ -1,7 +1,10 @@
 # ExaminerGraph scope and standards (refined)
 
-- Naming: repo `layneip-examiner-graph`; package `examiner_graph`; CLI `examiner-graph`.
-- Style: Python (PEP 8, ruff, black, isort, flake8, pylint); JS/TS (ESLint + Prettier).
-- Tests: pytest; target coverage ≥90%.
-- Docs: MkDocs Material.
-- Reproducibility: all operational steps include complete command logic.
+The [existing repository](../README.md) is `patent-examiner-analyzer`.
+The following items are design targets for future implementation.
+
+- Proposed package `examiner_graph` and CLI `examiner-graph`.
+- Use PEP 8, Ruff, Black, isort, Flake8 and Pylint for Python. Use ESLint and Prettier for JavaScript and TypeScript.
+- Test with pytest and target at least 90% coverage.
+- Build documentation with Material for MkDocs.
+- Include complete commands for each operational step.
